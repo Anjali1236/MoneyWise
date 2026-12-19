@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B2119"><meta name="description" content="CASHFLOW — Make Every Rupee Count. A personal pocket-money and savings tracker.">
+<title>CASHFLOW — Make Every Rupee Count</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<a class="brand" href="#" data-page="dashboard"><span>CASH</span>FLOW<small>MAKE EVERY RUPEE COUNT</small></a>
+<div class="side-label">WORKSPACE</div>
+<nav id="sideNav">
+<button class="nav-item active" data-page="dashboard"><i data-lucide="layout-dashboard"></i>Dashboard</button>
+<button class="nav-item" data-page="transactions"><i data-lucide="arrow-left-right"></i>Transactions</button>
+<button class="nav-item" data-page="goals"><i data-lucide="target"></i>Savings goals</button>
+<button class="nav-item" data-page="analytics"><i data-lucide="chart-no-axes-combined"></i>Analytics</button>
+<button class="nav-item" data-page="wrapped"><i data-lucide="sparkles"></i>CASHFLOW Wrapped</button>
+<button class="nav-item" data-page="coach"><i data-lucide="messages-square"></i>Money Coach</button>
+<button class="nav-item" data-page="learn"><i data-lucide="graduation-cap"></i>Learn</button>
+<button class="nav-item" data-page="wishlist"><i data-lucide="bookmark"></i>Wishlist planner</button>
+<button class="nav-item" data-page="challenges"><i data-lucide="trophy"></i>Challenges</button>
+</nav>
+<div class="sidebar-bottom"><div class="privacy-note"><i data-lucide="shield-check"></i><span>Your data stays in this browser.</span></div><button class="nav-item" data-page="settings"><i data-lucide="settings"></i>Settings</button></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button><div class="breadcrumb">Personal finance <span>/</span> <b id="pageName">Dashboard</b></div><div class="top-actions"><span class="local-pill"><i data-lucide="lock"></i> Private workspace</span><button class="avatar" title="Settings" data-goto="settings">CF</button></div></header>
+<div class="content" id="content"></div>
+<footer> <span>© CASHFLOW</span><span>Built for better money habits · Not a bank or financial adviser</span></footer>
+</main>
+</div>
+<div id="modalRoot"></div><div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body></html>
