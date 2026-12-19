@@ -9,6 +9,6 @@
 - Standardised equal-height dashboard cards and challenge cards in each grid row.
 - Added GitHub Pages deployment and quality-check workflows, smoke tests, contribution guidance, and MIT license.
 
-## 1.0.0 — Initial CASHFLOW build
+## 1.0.0 — Initial MONEYWISE build
 
 - Local-first finance tracker with transactions, goals, analytics, learning, wishlist, challenges, and exports.

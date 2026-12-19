@@ -1,6 +1,6 @@
-# Contributing to CASHFLOW
+# Contributing to MONEYWISE
 
-Thanks for helping improve CASHFLOW.
+Thanks for helping improve MONEYWISE.
 
 ## Before making a change
 - Keep the app local-first: never send financial records to a server.

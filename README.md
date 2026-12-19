@@ -1,10 +1,10 @@
-# CASHFLOW — Make Every Rupee Count
+# MONEYWISE — Make Every Rupee Count
 
-A local-first personal finance and pocket-money tracker for learning healthy money habits. CASHFLOW is designed around Indian Rupees (INR), with a dark forest-green interface and a responsive layout.
+A local-first personal finance and pocket-money tracker for learning healthy money habits. MONEYWISE is designed around Indian Rupees (INR), with a dark forest-green interface and a responsive layout.
 
 > **Privacy-first:** transaction and savings records stay in the browser's `localStorage`. There is no account, backend, database, or financial-data upload.
 
-## Run CASHFLOW
+## Run MONEYWISE
 
 1. Download or clone this repository.
 2. Open `index.html` in a modern browser (Chrome, Edge, Firefox, or Safari).
@@ -32,18 +32,18 @@ For the best results, run it through a local static server or GitHub Pages. The 
 - **Money Learning Zone:** short lessons and an interactive quiz.
 - **Dream Wishlist:** track wanted items, estimated prices, priorities, and convert an item into a savings goal.
 - **Weekly Money Report:** compares recorded income, expenses, and savings contributions over the last seven days.
-- Monthly CASHFLOW Wrapped, analytics, savings challenges, dark/light theme, CSV export, JSON backup, and reset controls.
+- Monthly MONEYWISE Wrapped, analytics, savings challenges, dark/light theme, CSV export, JSON backup, and reset controls.
 
 ## Repository structure
 
 ```text
-CASHFLOW/
+MONEYWISE/
 ├── .github/
 │   └── workflows/
 │       ├── pages.yml          # Deploy to GitHub Pages
 │       └── quality.yml        # Syntax and smoke checks
 ├── assets/
-│   └── logo.svg               # CASHFLOW logo asset
+│   └── logo.svg               # MONEYWISE logo asset
 ├── tests/
 │   └── smoke-check.js         # Dependency-free project checks
 ├── .gitignore
@@ -59,7 +59,7 @@ CASHFLOW/
 
 ## Dependencies
 
-CASHFLOW uses these browser libraries from public CDNs:
+MONEYWISE uses these browser libraries from public CDNs:
 
 - [Chart.js 4.4.7](https://www.chartjs.org/) — charts.
 - [Lucide 0.468.0](https://lucide.dev/) — interface icons.
@@ -69,7 +69,7 @@ The application itself has no npm runtime dependencies and no build process. An 
 
 ## Publish with GitHub Pages
 
-1. Create a new **public** or **private** repository on GitHub named `cashflow` (or another name you prefer).
+1. Create a new **public** or **private** repository on GitHub named `moneywise` (or another name you prefer).
 2. Upload or push the complete contents of this folder to the repository's root.
 3. Open **Settings → Pages**.
 4. Under **Build and deployment**, select **GitHub Actions**.
@@ -82,9 +82,9 @@ Install Git, open a terminal in this folder, and run:
 ```bash
 git init
 git add .
-git commit -m "Initial CASHFLOW project"
+git commit -m "Initial MONEYWISE project"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/cashflow.git
+git remote add origin https://github.com/YOUR-USERNAME/moneywise.git
 git push -u origin main
 ```
 
@@ -97,7 +97,7 @@ Replace `YOUR-USERNAME` with your GitHub username and use the repository URL Git
 - Clearing browser/site data can erase records. Use **Settings → Export all data as JSON** for a backup.
 - Anyone with access to the same unlocked browser profile may be able to view the data. Avoid entering sensitive account details.
 - Goal contributions allocate money already recorded/saved; they are not new income and do not change the cash balance.
-- CASHFLOW is an educational tracker, not a bank, payment service, investment service, or financial adviser.
+- MONEYWISE is an educational tracker, not a bank, payment service, investment service, or financial adviser.
 
 ## Checks
 
