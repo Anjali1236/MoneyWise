@@ -138,57 +138,40 @@ body{background:radial-gradient(ellipse at 85% 0%,#254837 0%,var(--bg) 55%);colo
 }
 
 
-/* =========================================================
-   MONEYWISE — Sunny Garden theme: warm, colourful and cosy
-   ========================================================= */
-:root{
- --bg:#fff7ed;--panel:#fffdf8;--card:#ffffff;--raised:#fff0df;
- --green:#278b72;--primary:#ff986b;--white:#342d3a;--text:#342d3a;
- --muted:#827987;--line:#f0dfd2;--red:#df6676;--yellow:#e7ad42;
- --shadow:0 12px 32px rgba(108,73,55,.09)
-}
-body{background:linear-gradient(135deg,#fff8ed 0%,#f8f2ff 48%,#effaf5 100%);color:var(--text)}
-.sidebar{background:linear-gradient(180deg,#fff0df 0%,#fce9ef 58%,#f1eaff 100%);border-color:#f0d9d2;box-shadow:5px 0 28px rgba(105,75,80,.05)}
-.brand{color:#3b3140}.brand span{color:#278b72}.brand small,.side-label{color:#9a7d83}
-.nav-item{color:#756a78;border-radius:14px;padding:12px 14px;transition:background .2s,transform .2s,color .2s}
-.nav-item svg{color:#a47a87}
-.nav-item:hover{background:#ffe1d5;color:#8b4f48;transform:translateX(2px)}
-.nav-item.active{background:linear-gradient(100deg,#d7f4e8,#e7e2ff);color:#287e68;box-shadow:inset 3px 0 #54b99a}
-.nav-item.active svg{color:#278b72}
-.sidebar-bottom .privacy-note{border-color:#e9d8d8;color:#887b85}
-.main{background:transparent;min-width:0}
-.topbar{background:rgba(255,253,248,.88);backdrop-filter:blur(14px);border-color:#f0dfd2}
-.breadcrumb,.local-pill{color:#827987}.breadcrumb b{color:#443747}
-.avatar{background:#dff4e9;color:#278b72;border-color:#c6e8d9}
-.content{min-width:0}
-.page-head{align-items:center}
-.eyebrow{color:#c77b58}
-h1,h2,h3{color:#3c3040}
-.card{background:rgba(255,255,255,.94);border:1px solid #f0dfd2;border-radius:22px;box-shadow:0 12px 32px rgba(108,73,55,.08);min-width:0;overflow:hidden}
-.card h2{letter-spacing:-.35px}
-.sub,.muted,.small-note,.goal-meta,.stat-foot{color:#877d88}
-.badge{background:#e7f7ef;color:#278b72;border:1px solid #d1efdf;border-radius:999px;padding:6px 11px}
-.btn{border:1px solid #ebddd4;background:#fff4e8;color:#5b4c57;border-radius:13px;transition:transform .16s,box-shadow .16s,filter .16s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 5px 13px #75504417}
-.btn.primary{background:linear-gradient(135deg,#ffad73,#ff8d78);border-color:#ff9b78;color:#542f31}
-.btn.danger{background:#fff0f1;color:#c75a69;border-color:#f6d6db}
-.stat-icon{background:#e6f5ed;color:#278b72}
-.progress{height:11px;background:#f4e9df;border-radius:99px;overflow:hidden}
-.progress span{background:linear-gradient(90deg,#5fc8a1,#9bdcaa,#ffc16e);border-radius:99px}
-.positive{color:#278b72}.negative{color:#d96576}
-.insight,.coach-message{background:#f5f0ff;border:1px solid #e9ddff;border-radius:15px;color:#5b5067}
-.achievement{background:#fff4e7;border:1px solid #f3dfc8;border-radius:16px}
-.tx-icon{background:#e9f6ef;color:#278b72}
-.weekly-grid>div{background:#fff2e7;border:1px solid #f5e2d4;border-radius:16px;padding:14px}
-.goal-card{background:linear-gradient(145deg,#fff 0%,#fff8f0 100%);border-color:#f1dfd1;border-radius:20px;padding:22px}
-.goal-head{align-items:flex-start}
-.goal-actions{display:flex;gap:9px;flex-wrap:wrap}
-.goal-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.chart-wrap{min-width:0}
-input,select,textarea{background:#fffdfb!important;border:1px solid #eadbd3!important;color:#423744!important;border-radius:12px!important}
-input:focus,select:focus,textarea:focus{outline:3px solid #bfe9d8!important;border-color:#63b99a!important}
-footer{background:rgba(255,253,248,.65);border-color:#f0dfd2;color:#8b8089}
-.empty-state{color:#877d88}
+/* Original MONEYWISE deep-green theme restored; retain balanced layouts. */
+:root{--bg:#0b2119;--panel:#10281f;--card:#142f24;--raised:#19382b;--green:#38d996;--primary:#16a36a;--white:#fff;--text:#f3f8f5;--muted:#a7bcaf;--line:#294638;--red:#f07878;--yellow:#e9c46a;--shadow:0 18px 50px #0003}
+body{background:var(--bg);color:var(--text)}
+.card,.goal-card{background:var(--card);border-color:var(--line);color:var(--text)}
+.sub,.muted,.small-note,.goal-meta,.stat-foot{color:var(--muted)}
+.badge{background:#19382b;color:var(--green);border-color:#294638}
+.btn{background:var(--raised);border-color:var(--line);color:var(--text)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn.danger{background:#3b2228;color:#ff929b;border-color:#67333b}
+.stat-icon,.tx-icon{background:#19382b;color:var(--green)}
+.progress{background:#0b2119}
+.progress span{background:linear-gradient(90deg,#16a36a,#38d996,#e9c46a)}
+.positive{color:#38d996}.negative{color:#f07878}
+.insight,.coach-message{background:#19382b;border-color:#294638;color:var(--text)}
+.achievement,.weekly-grid>div{background:#19382b;border-color:#294638}
+.goal-card{background:linear-gradient(145deg,#142f24,#19382b)}
+input,select,textarea{background:#10281f!important;border-color:#294638!important;color:#f3f8f5!important}
+input::placeholder,textarea::placeholder{color:#a7bcaf}
+footer{background:#0b2119cc;border-color:#294638;color:#a7bcaf}
+.empty-state{color:#a7bcaf}
+.piggy-summary .big-number{color:#38d996}
+.piggy-caption{color:#a7bcaf}
+.bowl-pig{font-size:88px;filter:drop-shadow(0 8px 5px #0006) drop-shadow(0 -2px 3px #fff7);text-shadow:0 -2px 0 #fff8}
+.bowl-shape{background:linear-gradient(180deg,#38d996 0%,#16a36a 52%,#0c754f 100%);border-color:#b9f4d8;box-shadow:inset 0 10px 0 #ffffff38,0 9px 0 #064d3b,0 15px 24px #0005}
+.bowl-shape:before{border-color:#b9f4d8;background:linear-gradient(90deg,#16a36a,#75e6b5)}
+.bowl-coins{background:radial-gradient(ellipse,#ffe28a 0 36%,#c88925 39% 47%,transparent 50%)}
+.bowl-hint{color:#e9c46a}
+.bowl-sparkle{color:#e9c46a}
+.buddy{background:radial-gradient(circle at 32% 22%,#ffffff38,transparent 38%),linear-gradient(145deg,#294b3b,#19382b);border:1px solid #3d6b55;box-shadow:inset 0 4px 12px #ffffff18,0 10px 24px #0005;font-size:68px;filter:drop-shadow(0 3px 2px #0004)}
+.buddy:before{content:"";position:absolute;inset:9px 12px auto auto;width:22px;height:10px;border-radius:50%;background:#ffffff38;filter:blur(2px);transform:rotate(-35deg);pointer-events:none}
+.buddy:after{content:"💖";filter:drop-shadow(0 2px 4px #0005)}
+/* Keep character faces round, glossy and expressive without changing their meaning. */
+.bowl-pig,.buddy{transform-style:preserve-3d}
+@media(prefers-reduced-motion:reduce){.bowl-pig,.buddy,.bowl-sparkle,.bowl-pig:after{animation:none!important}}
 /* Balanced layouts: paired widgets always share the available width. */
 .grid{min-width:0;align-items:stretch}
 .grid>*{min-width:0}
