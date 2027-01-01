@@ -136,3 +136,95 @@ body{background:radial-gradient(ellipse at 85% 0%,#254837 0%,var(--bg) 55%);colo
  .grid.stats,.weekly-grid{grid-template-columns:1fr}
  .piggy-layout{grid-template-columns:1fr;text-align:center;justify-items:center}
 }
+
+
+/* =========================================================
+   MONEYWISE — Sunny Garden theme: warm, colourful and cosy
+   ========================================================= */
+:root{
+ --bg:#fff7ed;--panel:#fffdf8;--card:#ffffff;--raised:#fff0df;
+ --green:#278b72;--primary:#ff986b;--white:#342d3a;--text:#342d3a;
+ --muted:#827987;--line:#f0dfd2;--red:#df6676;--yellow:#e7ad42;
+ --shadow:0 12px 32px rgba(108,73,55,.09)
+}
+body{background:linear-gradient(135deg,#fff8ed 0%,#f8f2ff 48%,#effaf5 100%);color:var(--text)}
+.sidebar{background:linear-gradient(180deg,#fff0df 0%,#fce9ef 58%,#f1eaff 100%);border-color:#f0d9d2;box-shadow:5px 0 28px rgba(105,75,80,.05)}
+.brand{color:#3b3140}.brand span{color:#278b72}.brand small,.side-label{color:#9a7d83}
+.nav-item{color:#756a78;border-radius:14px;padding:12px 14px;transition:background .2s,transform .2s,color .2s}
+.nav-item svg{color:#a47a87}
+.nav-item:hover{background:#ffe1d5;color:#8b4f48;transform:translateX(2px)}
+.nav-item.active{background:linear-gradient(100deg,#d7f4e8,#e7e2ff);color:#287e68;box-shadow:inset 3px 0 #54b99a}
+.nav-item.active svg{color:#278b72}
+.sidebar-bottom .privacy-note{border-color:#e9d8d8;color:#887b85}
+.main{background:transparent;min-width:0}
+.topbar{background:rgba(255,253,248,.88);backdrop-filter:blur(14px);border-color:#f0dfd2}
+.breadcrumb,.local-pill{color:#827987}.breadcrumb b{color:#443747}
+.avatar{background:#dff4e9;color:#278b72;border-color:#c6e8d9}
+.content{min-width:0}
+.page-head{align-items:center}
+.eyebrow{color:#c77b58}
+h1,h2,h3{color:#3c3040}
+.card{background:rgba(255,255,255,.94);border:1px solid #f0dfd2;border-radius:22px;box-shadow:0 12px 32px rgba(108,73,55,.08);min-width:0;overflow:hidden}
+.card h2{letter-spacing:-.35px}
+.sub,.muted,.small-note,.goal-meta,.stat-foot{color:#877d88}
+.badge{background:#e7f7ef;color:#278b72;border:1px solid #d1efdf;border-radius:999px;padding:6px 11px}
+.btn{border:1px solid #ebddd4;background:#fff4e8;color:#5b4c57;border-radius:13px;transition:transform .16s,box-shadow .16s,filter .16s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 5px 13px #75504417}
+.btn.primary{background:linear-gradient(135deg,#ffad73,#ff8d78);border-color:#ff9b78;color:#542f31}
+.btn.danger{background:#fff0f1;color:#c75a69;border-color:#f6d6db}
+.stat-icon{background:#e6f5ed;color:#278b72}
+.progress{height:11px;background:#f4e9df;border-radius:99px;overflow:hidden}
+.progress span{background:linear-gradient(90deg,#5fc8a1,#9bdcaa,#ffc16e);border-radius:99px}
+.positive{color:#278b72}.negative{color:#d96576}
+.insight,.coach-message{background:#f5f0ff;border:1px solid #e9ddff;border-radius:15px;color:#5b5067}
+.achievement{background:#fff4e7;border:1px solid #f3dfc8;border-radius:16px}
+.tx-icon{background:#e9f6ef;color:#278b72}
+.weekly-grid>div{background:#fff2e7;border:1px solid #f5e2d4;border-radius:16px;padding:14px}
+.goal-card{background:linear-gradient(145deg,#fff 0%,#fff8f0 100%);border-color:#f1dfd1;border-radius:20px;padding:22px}
+.goal-head{align-items:flex-start}
+.goal-actions{display:flex;gap:9px;flex-wrap:wrap}
+.goal-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.chart-wrap{min-width:0}
+input,select,textarea{background:#fffdfb!important;border:1px solid #eadbd3!important;color:#423744!important;border-radius:12px!important}
+input:focus,select:focus,textarea:focus{outline:3px solid #bfe9d8!important;border-color:#63b99a!important}
+footer{background:rgba(255,253,248,.65);border-color:#f0dfd2;color:#8b8089}
+.empty-state{color:#877d88}
+/* Balanced layouts: paired widgets always share the available width. */
+.grid{min-width:0;align-items:stretch}
+.grid>*{min-width:0}
+.grid.two-col{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid.two-col>.card,.grid.two-col>section{min-width:0}
+.grid.two-col>section{display:flex;flex-direction:column;gap:0}
+.grid.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.grid.stats>.card{height:100%}
+.goal-card{width:100%;height:auto;min-height:190px}
+.piggy-card,.weekly-grid,.achievement{min-width:0}
+.piggy-layout{display:grid;grid-template-columns:minmax(180px,230px) minmax(0,1fr);gap:25px;align-items:center}
+.piggy-scene{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.piggy-caption{font-size:11px;color:#9a8790;font-weight:700}
+.piggy-summary{min-width:0}
+.piggy-summary .big-number{color:#278b72}
+.piggy-summary .small-note{max-width:360px}
+.coin-bowl{position:relative;width:210px;height:190px;border:0;background:radial-gradient(ellipse at 50% 88%,#ffd9a7 0 48%,transparent 49%);border-radius:50%;display:flex;align-items:flex-start;justify-content:center;padding:0;cursor:pointer;isolation:isolate;overflow:visible}
+.bowl-pig{position:absolute;z-index:3;top:2px;left:50%;transform:translateX(-50%);font-size:82px;line-height:1;filter:drop-shadow(0 7px 3px #8a52602b);animation:piggy-bob 2.8s ease-in-out infinite;transform-origin:50% 80%}
+.bowl-shape{position:absolute;z-index:2;bottom:30px;left:12px;right:12px;height:88px;border-radius:0 0 95px 95px;background:linear-gradient(180deg,#ffbd7d 0%,#f58e76 48%,#d96f77 100%);border:5px solid #fff0d9;box-shadow:inset 0 9px 0 #ffe1b4,0 9px 0 #c96d6b55,0 15px 24px #9c657022}
+.bowl-shape:before{content:"";position:absolute;left:-5px;right:-5px;top:-10px;height:22px;border:5px solid #fff0d9;border-radius:50%;background:linear-gradient(90deg,#f7a56f,#ffd18e)}
+.bowl-coins{position:absolute;z-index:4;bottom:83px;left:50%;width:70px;height:20px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse,#ffd66f 0 36%,#d88c32 39% 47%,transparent 50%);opacity:.9}
+.bowl-hint{position:absolute;z-index:5;bottom:4px;left:0;right:0;text-align:center;font-size:9px;letter-spacing:1.1px;font-weight:800;color:#a55b59}
+.bowl-sparkle{position:absolute;z-index:5;color:#e8ad48;font-size:24px;animation:sparkle-pop 2s ease-in-out infinite}
+.sparkle-one{top:40px;right:14px}
+.falling-coin{position:absolute;z-index:8;top:50px;left:50%;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff1a4,#e9a82e);border:2px solid #c88925;color:#925d18;font-size:12px;font-weight:900;box-shadow:0 3px 6px #714b3633;pointer-events:none;animation:coin-plop .82s cubic-bezier(.2,.7,.35,1) forwards}
+.coin-bowl.bowl-bounce .bowl-pig{animation:piggy-cheer .48s ease}
+.coin-bowl:focus-visible{outline:4px solid #a9e4cb;outline-offset:4px}
+@keyframes coin-plop{0%{opacity:0;transform:translate(-50%,-10px) rotate(-30deg) scale(.6)}35%{opacity:1;transform:translate(-50%,45px) rotate(130deg) scale(1.1)}75%{opacity:1;transform:translate(-50%,105px) rotate(260deg) scale(.9)}100%{opacity:0;transform:translate(-50%,122px) rotate(320deg) scale(.5)}}
+@keyframes piggy-bob{0%,100%{transform:translateX(-50%) rotate(-3deg)}50%{transform:translateX(-50%) translateY(-7px) rotate(3deg)}}
+@keyframes piggy-cheer{0%,100%{transform:translateX(-50%) rotate(0) scale(1)}35%{transform:translateX(-50%) rotate(-12deg) scale(1.12)}70%{transform:translateX(-50%) rotate(10deg) scale(1.08)}}
+@keyframes sparkle-pop{0%,100%{opacity:.4;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(18deg)}}
+.buddy{width:100px;height:100px;border-radius:30px;background:linear-gradient(145deg,#fff0d9,#e5d9ff);display:grid;place-items:center;font-size:62px;box-shadow:0 8px 0 #c7b3c333;animation:panda-sway 3.2s ease-in-out infinite;transform-origin:50% 85%;position:relative;margin:8px 0 14px}
+.buddy:after{content:"💖";position:absolute;right:-9px;top:-9px;font-size:22px;animation:heart-float 1.8s ease-in-out infinite}
+@keyframes panda-sway{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-6px)}}
+@keyframes heart-float{0%,100%{transform:translateY(3px) scale(.9)}50%{transform:translateY(-5px) scale(1.12)}}
+@media(max-width:1050px){.grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.piggy-layout{grid-template-columns:160px minmax(0,1fr)}.coin-bowl{transform:scale(.85);transform-origin:center}}
+@media(max-width:760px){.grid.two-col{grid-template-columns:1fr}.grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.piggy-layout{grid-template-columns:1fr;justify-items:center;text-align:center}.piggy-summary{width:100%}.coin-bowl{transform:none}.topbar{padding:0 16px}.content{padding:22px 16px 38px}footer{padding:16px;gap:8px;flex-wrap:wrap}}
+@media(max-width:440px){.grid.stats{grid-template-columns:1fr}.coin-bowl{transform:scale(.9)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
