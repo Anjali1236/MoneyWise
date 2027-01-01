@@ -280,3 +280,12 @@ footer{background:#0b2119cc;border-color:#294638;color:#a7bcaf}
 .savings-jar.bowl-bounce .jar-glass{animation:jar-jiggle .42s ease}
 @keyframes jar-jiggle{0%,100%{transform:translateX(-50%) rotate(0)}25%{transform:translateX(-50%) rotate(-4deg)}65%{transform:translateX(-50%) rotate(4deg)}}
 @media(max-width:650px){.piggy-layout{grid-template-columns:1fr}.coin-bowl.savings-jar{margin:auto}}
+
+/* Penny perches on the jar lid; use the native emoji so no square image background appears. */
+.penny-perched{position:absolute;z-index:6;left:50%;top:-20px;transform:translateX(-50%);font-family:system-ui,sans-serif;font-size:62px;line-height:1;filter:drop-shadow(0 5px 3px #173e2b44);transform-origin:50% 90%;animation:penny-perch 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes penny-perch{0%,100%{transform:translateX(-50%) rotate(-3deg) translateY(0)}50%{transform:translateX(-50%) rotate(3deg) translateY(-5px)}}
+.savings-jar .falling-coin{position:absolute;left:var(--coin-x,50%);top:0;z-index:8;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff4a9,#e7a72e);border:2px solid #bf8426;color:#875617;font-size:12px;font-weight:900;font-style:normal;box-shadow:0 3px 5px #52360a55;animation:coin-rain 1.25s cubic-bezier(.2,.65,.35,1) var(--coin-delay,0ms) both;pointer-events:none}
+@keyframes coin-rain{0%{opacity:0;transform:translateY(-20px) rotate(0) scale(.7)}12%{opacity:1}78%{opacity:1}100%{opacity:0;transform:translateY(155px) rotate(var(--coin-spin,360deg)) scale(.9)}}
+.savings-jar.bowl-bounce .penny-perched{animation:penny-cheer .48s ease}
+@keyframes penny-cheer{0%,100%{transform:translateX(-50%) rotate(0) translateY(0)}35%{transform:translateX(-50%) rotate(-9deg) translateY(-12px)}70%{transform:translateX(-50%) rotate(9deg) translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.penny-perched,.savings-jar .falling-coin{animation-duration:.01ms;animation-iteration-count:1}}
