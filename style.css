@@ -45,3 +45,25 @@ html{min-height:100%;overflow-x:hidden;overflow-y:auto}body{min-height:100vh;hei
 .grid.two-col{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
 .grid.two-col>*{min-width:0}
 @media(max-width:1100px){.grid.two-col{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Keep the top-right MONEYWISE avatar letters centred inside the circle. */
+.topbar .avatar{
+  box-sizing:border-box;
+  width:36px;
+  min-width:36px;
+  max-width:36px;
+  height:36px;
+  min-height:36px;
+  padding:0;
+  margin:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 36px;
+  line-height:1;
+  text-align:center;
+  border-radius:50%;
+  overflow:hidden;
+  white-space:nowrap;
+}
