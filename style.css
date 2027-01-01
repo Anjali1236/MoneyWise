@@ -23,3 +23,293 @@
 .weekly-grid b{font:800 16px Manrope;overflow-wrap:anywhere}
 .buddy{width:66px;height:66px;display:grid;place-items:center;border-radius:18px;background:var(--raised);font-size:39px;margin:8px 0 14px}
 @media(max-width:760px){.challenge-grid{grid-template-columns:1fr}.challenge-card{min-height:230px}.piggy-layout{grid-template-columns:100px 1fr;gap:14px}.piggy-visual{width:100px;height:100px}.piggy-emoji{font-size:48px}.weekly-grid{grid-template-columns:1fr}.badge-grid{grid-template-columns:1fr}}
+
+/* MONEYWISE v2 additions */
+.equal-cards>.card{height:100%;min-height:245px;display:flex;flex-direction:column}.equal-cards{align-items:stretch}.calc-card{max-width:430px}.calc-display{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);font:700 30px Manrope;text-align:right;padding:18px;margin-bottom:14px}.calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.calc-key{min-height:54px;border:1px solid var(--line);border-radius:10px;background:var(--raised);color:var(--text);font-weight:800;font-size:17px}.calc-key.op{color:var(--green)}.calc-key.primary{background:var(--primary);color:#062116}.converter{max-width:620px}.converter-result{margin-top:22px;padding:20px;background:var(--raised);border-radius:12px}.chat-log{display:grid;gap:9px;max-height:340px;overflow:auto;margin:18px 0}.chat-user{justify-self:end;max-width:85%;padding:11px 14px;background:#1b4936;border-radius:12px;color:#eafff4}.chat-form{display:flex;gap:9px}.chat-form input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:11px;color:var(--text)}@media(max-width:900px){.equal-cards>.card{min-height:0}}@media(max-width:600px){.calc-card{padding:13px}.calc-key{min-height:48px}.chat-form{flex-direction:column}}
+
+/* Dashboard/page scrolling: keep the document scrollable instead of clipping long pages. */
+html{min-height:100%;overflow-x:hidden;overflow-y:auto}body{min-height:100vh;height:auto;overflow-x:hidden;overflow-y:auto}.app-shell{min-height:100vh;height:auto}.main{min-height:100vh;height:auto;overflow:visible}.content{min-height:0;height:auto;overflow:visible}
+
+
+/* Analytics layout and navigation overflow fixes */
+.analytics-stats{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+.analytics-stats>.stat{min-width:0}
+.analytics-stats .stat-value{overflow-wrap:anywhere}
+@media(max-width:1250px){.analytics-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.analytics-stats{grid-template-columns:1fr}}
+.sidebar{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#315b46 transparent}
+.sidebar nav{flex:0 0 auto}
+.sidebar-bottom{flex:0 0 auto;margin-top:16px}
+@media(min-width:761px){.sidebar{transform:none;position:fixed;inset:0 auto 0 0}.main{margin-left:265px}}
+@media(max-width:760px){.sidebar{transform:translateX(-100%);height:100dvh;max-height:100vh}.sidebar.open{transform:translateX(0)}.main{margin-left:0}}
+.grid.two-col{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.grid.two-col>*{min-width:0}
+@media(max-width:1100px){.grid.two-col{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Keep the top-right MONEYWISE avatar letters centred inside the circle. */
+.topbar .avatar{
+  box-sizing:border-box;
+  width:36px;
+  min-width:36px;
+  max-width:36px;
+  height:36px;
+  min-height:36px;
+  padding:0;
+  margin:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 36px;
+  line-height:1;
+  text-align:center;
+  border-radius:50%;
+  overflow:hidden;
+  white-space:nowrap;
+}
+
+
+/* Warm, cheerful MONEYWISE visual refresh */
+:root{
+ --bg:#10251d;
+ --panel:#183329;
+ --card:#1b3a2e;
+ --raised:#254638;
+ --green:#63e6ad;
+ --primary:#f0a35e;
+ --white:#fffaf2;
+ --text:#fff8ee;
+ --muted:#c0cbbd;
+ --line:#365849;
+ --red:#ff8985;
+ --yellow:#f4ca72;
+ --shadow:0 16px 42px rgba(3,18,12,.22);
+}
+body{background:radial-gradient(ellipse at 85% 0%,#254837 0%,var(--bg) 55%);color:var(--text)}
+.sidebar{background:#142e24;border-color:#365849}
+.brand span,.nav-item:hover,.nav-item.active{color:var(--green)}
+.nav-item:hover,.nav-item.active{background:#294c3a}
+.card{border-radius:20px;background:linear-gradient(145deg,#204333 0%,var(--card) 72%);border-color:#3c5c49;box-shadow:0 12px 32px rgba(0,0,0,.14)}
+.btn{border-radius:12px}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#302014}
+.badge{background:#31533e;color:#a1f0c5;border-radius:999px}
+.stat-icon{background:#31533e;color:var(--green);border-radius:13px}
+.progress{background:#294b3b;border-radius:999px;overflow:hidden}
+.progress span{border-radius:999px;background:linear-gradient(90deg,#65dba4,#f2b36e)}
+.achievement{background:#294638;border-color:#42644f;border-radius:14px}
+.weekly-grid>div{background:#294638;border-radius:14px}
+.buddy{width:88px;height:88px;border-radius:26px;background:radial-gradient(circle at 35% 25%,#fff1d6,#f4bd8b 65%,#e99572);font-size:54px;box-shadow:0 7px 0 #a7654d33;position:relative}
+.buddy:after{content:"✦";position:absolute;right:-8px;top:-10px;color:#f4ca72;font-size:22px}
+.piggy-visual{width:148px;height:148px;border:5px solid #f4c58c;background:radial-gradient(circle at 35% 25%,#fff0d7,#f5c18d 70%);box-shadow:0 8px 0 rgba(0,0,0,.12)}
+.piggy-fill{background:linear-gradient(0deg,#f09a65,#f6cb79);opacity:.8}
+.piggy-emoji{font-size:76px;filter:drop-shadow(0 5px 3px #7a483544)}
+/* Consistent columns, predictable card sizing and no horizontal page spill. */
+.main{width:calc(100% - 248px);min-width:0}
+.content{width:100%;max-width:1440px;min-width:0;margin:0 auto;padding:clamp(18px,2.4vw,38px)}
+.grid{width:100%;min-width:0;align-items:stretch}
+.grid>*{min-width:0;max-width:100%}
+.grid.two-col{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{height:100%;min-width:0;overflow-wrap:anywhere}
+.challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(270px,1fr)}
+.challenge-card{min-height:270px}
+.piggy-layout{grid-template-columns:minmax(110px,148px) minmax(0,1fr)}
+.weekly-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.weekly-grid>div{min-width:0}
+.weekly-grid b,.stat-value{overflow-wrap:anywhere}
+@media(max-width:1100px){
+ .grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .weekly-grid{grid-template-columns:1fr}
+ .piggy-layout{grid-template-columns:100px minmax(0,1fr)}
+ .piggy-visual{width:100px;height:100px}
+ .piggy-emoji{font-size:52px}
+}
+@media(max-width:760px){
+ .main{width:100%}
+ .grid.two-col,.challenge-grid{grid-template-columns:1fr}
+ .grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .content{padding:18px 14px 32px}
+ .weekly-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:460px){
+ .grid.stats,.weekly-grid{grid-template-columns:1fr}
+ .piggy-layout{grid-template-columns:1fr;text-align:center;justify-items:center}
+}
+
+
+/* Original MONEYWISE deep-green theme restored; retain balanced layouts. */
+:root{--bg:#0b2119;--panel:#10281f;--card:#142f24;--raised:#19382b;--green:#38d996;--primary:#16a36a;--white:#fff;--text:#f3f8f5;--muted:#a7bcaf;--line:#294638;--red:#f07878;--yellow:#e9c46a;--shadow:0 18px 50px #0003}
+body{background:var(--bg);color:var(--text)}
+.card,.goal-card{background:var(--card);border-color:var(--line);color:var(--text)}
+.sub,.muted,.small-note,.goal-meta,.stat-foot{color:var(--muted)}
+.badge{background:#19382b;color:var(--green);border-color:#294638}
+.btn{background:var(--raised);border-color:var(--line);color:var(--text)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn.danger{background:#3b2228;color:#ff929b;border-color:#67333b}
+.stat-icon,.tx-icon{background:#19382b;color:var(--green)}
+.progress{background:#0b2119}
+.progress span{background:linear-gradient(90deg,#16a36a,#38d996,#e9c46a)}
+.positive{color:#38d996}.negative{color:#f07878}
+.insight,.coach-message{background:#19382b;border-color:#294638;color:var(--text)}
+.achievement,.weekly-grid>div{background:#19382b;border-color:#294638}
+.goal-card{background:linear-gradient(145deg,#142f24,#19382b)}
+input,select,textarea{background:#10281f!important;border-color:#294638!important;color:#f3f8f5!important}
+input::placeholder,textarea::placeholder{color:#a7bcaf}
+footer{background:#0b2119cc;border-color:#294638;color:#a7bcaf}
+.empty-state{color:#a7bcaf}
+.piggy-summary .big-number{color:#38d996}
+.piggy-caption{color:#a7bcaf}
+.bowl-pig{font-size:88px;filter:drop-shadow(0 8px 5px #0006) drop-shadow(0 -2px 3px #fff7);text-shadow:0 -2px 0 #fff8}
+.bowl-shape{background:linear-gradient(180deg,#38d996 0%,#16a36a 52%,#0c754f 100%);border-color:#b9f4d8;box-shadow:inset 0 10px 0 #ffffff38,0 9px 0 #064d3b,0 15px 24px #0005}
+.bowl-shape:before{border-color:#b9f4d8;background:linear-gradient(90deg,#16a36a,#75e6b5)}
+.bowl-coins{background:radial-gradient(ellipse,#ffe28a 0 36%,#c88925 39% 47%,transparent 50%)}
+.bowl-hint{color:#e9c46a}
+.bowl-sparkle{color:#e9c46a}
+.buddy{background:radial-gradient(circle at 32% 22%,#ffffff38,transparent 38%),linear-gradient(145deg,#294b3b,#19382b);border:1px solid #3d6b55;box-shadow:inset 0 4px 12px #ffffff18,0 10px 24px #0005;font-size:68px;filter:drop-shadow(0 3px 2px #0004)}
+.buddy:before{content:"";position:absolute;inset:9px 12px auto auto;width:22px;height:10px;border-radius:50%;background:#ffffff38;filter:blur(2px);transform:rotate(-35deg);pointer-events:none}
+.buddy:after{content:"💖";filter:drop-shadow(0 2px 4px #0005)}
+/* Keep character faces round, glossy and expressive without changing their meaning. */
+.bowl-pig,.buddy{transform-style:preserve-3d}
+@media(prefers-reduced-motion:reduce){.bowl-pig,.buddy,.bowl-sparkle,.bowl-pig:after{animation:none!important}}
+/* Balanced layouts: paired widgets always share the available width. */
+.grid{min-width:0;align-items:stretch}
+.grid>*{min-width:0}
+.grid.two-col{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid.two-col>.card,.grid.two-col>section{min-width:0}
+.grid.two-col>section{display:flex;flex-direction:column;gap:0}
+.grid.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.grid.stats>.card{height:100%}
+.goal-card{width:100%;height:auto;min-height:190px}
+.piggy-card,.weekly-grid,.achievement{min-width:0}
+.piggy-layout{display:grid;grid-template-columns:minmax(180px,230px) minmax(0,1fr);gap:25px;align-items:center}
+.piggy-scene{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.piggy-caption{font-size:11px;color:#9a8790;font-weight:700}
+.piggy-summary{min-width:0}
+.piggy-summary .big-number{color:#278b72}
+.piggy-summary .small-note{max-width:360px}
+.coin-bowl{position:relative;width:210px;height:190px;border:0;background:radial-gradient(ellipse at 50% 88%,#ffd9a7 0 48%,transparent 49%);border-radius:50%;display:flex;align-items:flex-start;justify-content:center;padding:0;cursor:pointer;isolation:isolate;overflow:visible}
+.bowl-pig{position:absolute;z-index:3;top:2px;left:50%;transform:translateX(-50%);font-size:82px;line-height:1;filter:drop-shadow(0 7px 3px #8a52602b);animation:piggy-bob 2.8s ease-in-out infinite;transform-origin:50% 80%}
+.bowl-shape{position:absolute;z-index:2;bottom:30px;left:12px;right:12px;height:88px;border-radius:0 0 95px 95px;background:linear-gradient(180deg,#ffbd7d 0%,#f58e76 48%,#d96f77 100%);border:5px solid #fff0d9;box-shadow:inset 0 9px 0 #ffe1b4,0 9px 0 #c96d6b55,0 15px 24px #9c657022}
+.bowl-shape:before{content:"";position:absolute;left:-5px;right:-5px;top:-10px;height:22px;border:5px solid #fff0d9;border-radius:50%;background:linear-gradient(90deg,#f7a56f,#ffd18e)}
+.bowl-coins{position:absolute;z-index:4;bottom:83px;left:50%;width:70px;height:20px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse,#ffd66f 0 36%,#d88c32 39% 47%,transparent 50%);opacity:.9}
+.bowl-hint{position:absolute;z-index:5;bottom:4px;left:0;right:0;text-align:center;font-size:9px;letter-spacing:1.1px;font-weight:800;color:#a55b59}
+.bowl-sparkle{position:absolute;z-index:5;color:#e8ad48;font-size:24px;animation:sparkle-pop 2s ease-in-out infinite}
+.sparkle-one{top:40px;right:14px}
+.falling-coin{position:absolute;z-index:8;top:50px;left:50%;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff1a4,#e9a82e);border:2px solid #c88925;color:#925d18;font-size:12px;font-weight:900;box-shadow:0 3px 6px #714b3633;pointer-events:none;animation:coin-plop .82s cubic-bezier(.2,.7,.35,1) forwards}
+.coin-bowl.bowl-bounce .bowl-pig{animation:piggy-cheer .48s ease}
+.coin-bowl:focus-visible{outline:4px solid #a9e4cb;outline-offset:4px}
+@keyframes coin-plop{0%{opacity:0;transform:translate(-50%,-10px) rotate(-30deg) scale(.6)}35%{opacity:1;transform:translate(-50%,45px) rotate(130deg) scale(1.1)}75%{opacity:1;transform:translate(-50%,105px) rotate(260deg) scale(.9)}100%{opacity:0;transform:translate(-50%,122px) rotate(320deg) scale(.5)}}
+@keyframes piggy-bob{0%,100%{transform:translateX(-50%) rotate(-3deg)}50%{transform:translateX(-50%) translateY(-7px) rotate(3deg)}}
+@keyframes piggy-cheer{0%,100%{transform:translateX(-50%) rotate(0) scale(1)}35%{transform:translateX(-50%) rotate(-12deg) scale(1.12)}70%{transform:translateX(-50%) rotate(10deg) scale(1.08)}}
+@keyframes sparkle-pop{0%,100%{opacity:.4;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(18deg)}}
+.buddy{width:100px;height:100px;border-radius:30px;background:linear-gradient(145deg,#fff0d9,#e5d9ff);display:grid;place-items:center;font-size:62px;box-shadow:0 8px 0 #c7b3c333;animation:panda-sway 3.2s ease-in-out infinite;transform-origin:50% 85%;position:relative;margin:8px 0 14px}
+.buddy:after{content:"💖";position:absolute;right:-9px;top:-9px;font-size:22px;animation:heart-float 1.8s ease-in-out infinite}
+@keyframes panda-sway{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-6px)}}
+@keyframes heart-float{0%,100%{transform:translateY(3px) scale(.9)}50%{transform:translateY(-5px) scale(1.12)}}
+@media(max-width:1050px){.grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.piggy-layout{grid-template-columns:160px minmax(0,1fr)}.coin-bowl{transform:scale(.85);transform-origin:center}}
+@media(max-width:760px){.grid.two-col{grid-template-columns:1fr}.grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.piggy-layout{grid-template-columns:1fr;justify-items:center;text-align:center}.piggy-summary{width:100%}.coin-bowl{transform:none}.topbar{padding:0 16px}.content{padding:22px 16px 38px}footer{padding:16px;gap:8px;flex-wrap:wrap}}
+@media(max-width:440px){.grid.stats{grid-template-columns:1fr}.coin-bowl{transform:scale(.9)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* Kawaii MONEYWISE mascots */
+.bowl-pig.mascot-pig{display:block;position:relative;z-index:3;width:clamp(112px,15vw,158px);height:auto;max-height:175px;object-fit:contain;margin:0 auto -8px;filter:drop-shadow(0 8px 8px #0006);animation:penny-bob 3.2s ease-in-out infinite;transform-origin:50% 85%}
+.buddy{position:relative;overflow:visible;width:116px;height:116px;border-radius:30px;display:grid;place-items:center;background:radial-gradient(circle at 30% 18%,#ffffff35,transparent 38%),linear-gradient(145deg,#244a38,#10281f);border:1px solid #3d6b55;box-shadow:inset 0 5px 14px #ffffff18,0 12px 25px #0004;margin:10px 0 16px}
+.mascot-buddy{width:100%;height:100%;object-fit:contain;border-radius:24px;filter:drop-shadow(0 5px 6px #0005);animation:buddy-sway 4s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes penny-bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-7px) rotate(1deg)}}
+@keyframes buddy-sway{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-5px)}}
+.coin-bowl:focus-visible{outline:3px solid var(--green);outline-offset:5px}
+@media(prefers-reduced-motion:reduce){.mascot-pig,.mascot-buddy{animation:none}}
+
+/* Penny sits snugly inside her coin bowl; the front rim overlaps her lower body. */
+.coin-bowl{height:190px;align-items:stretch;justify-content:center}
+.bowl-pig.mascot-pig{position:absolute;left:50%;top:auto;bottom:35px;width:146px;height:146px;max-height:none;object-fit:contain;margin:0;transform:translateX(-50%);z-index:3;animation:penny-bob-seated 3.2s ease-in-out infinite;transform-origin:50% 90%}
+.bowl-shape{z-index:4;bottom:25px;height:76px}
+.bowl-shape:before{top:-11px}
+.bowl-coins{z-index:5;bottom:84px}
+.bowl-hint{z-index:6}
+@keyframes penny-bob-seated{0%,100%{transform:translateX(-50%) translateY(0) rotate(-1deg)}50%{transform:translateX(-50%) translateY(-4px) rotate(1deg)}}
+/* Small lively touches throughout the interface. */
+.card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0002}
+.btn,.icon-btn,.nav-item,.calc-key{transition:transform .16s ease,filter .16s ease,background-color .16s ease,box-shadow .16s ease}
+.btn:hover,.icon-btn:hover,.calc-key:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn:active,.icon-btn:active,.calc-key:active{transform:translateY(1px) scale(.98)}
+.nav-item:hover{transform:translateX(3px)}
+.progress span{transition:width .65s cubic-bezier(.2,.7,.2,1)}
+.badge,.achievement{transition:transform .2s ease,box-shadow .2s ease}
+.achievement:hover{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 8px 18px #0002}
+.stat-card,.stat{animation:soft-arrive .45s ease both}
+@keyframes soft-arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.card,.btn,.icon-btn,.nav-item,.calc-key,.achievement{transition:none}.card:hover,.nav-item:hover{transform:none}}
+
+/* Penny: remove the square silhouette and keep her clearly in front of the bowl. */
+.coin-bowl{isolation:isolate}
+.bowl-pig.mascot-pig{
+  z-index:5;
+  bottom:35px;
+  width:146px;
+  height:146px;
+  object-fit:contain;
+  border-radius:50%;
+  clip-path:circle(49% at 50% 50%);
+  mix-blend-mode:lighten;
+  filter:drop-shadow(0 5px 7px #0005);
+}
+.bowl-shape{z-index:3;pointer-events:none}
+.bowl-shape:before{z-index:1}
+.bowl-coins{z-index:6}
+.bowl-hint{z-index:7}
+
+/* Penny's savings garden: a self-contained CSS jar, no external mascot image. */
+.coin-bowl.savings-jar{width:220px;height:205px;display:flex;align-items:center;justify-content:center;background:none;border:0;border-radius:0;overflow:visible;position:relative;cursor:pointer;isolation:isolate}
+.jar-glass{position:absolute;left:50%;top:38px;transform:translateX(-50%);width:145px;height:132px;border:5px solid #a8e4cb;border-top:0;border-radius:18px 18px 34px 34px;background:linear-gradient(110deg,#d8fff0aa 0 12%,#ffffff20 13% 23%,#9bdcc533 24% 100%);box-shadow:inset 8px 0 12px #fff5,inset -8px 0 12px #4b9d7a22,0 12px 18px #123d3022;overflow:hidden;z-index:2}
+.jar-glass:before{content:"";position:absolute;left:13px;top:13px;width:10px;height:78px;border-radius:9px;background:#fff8;transform:rotate(7deg)}
+.jar-lid{position:absolute;z-index:4;left:50%;top:27px;transform:translateX(-50%);width:158px;height:20px;border-radius:9px;background:linear-gradient(#f7d78c,#dba84e);border:3px solid #fff0c9;box-shadow:0 4px 0 #b77e3b55}
+.jar-base{position:absolute;z-index:1;left:50%;bottom:30px;transform:translateX(-50%);width:155px;height:15px;border-radius:50%;background:#74b99b55;filter:blur(4px)}
+.jar-label{position:absolute;z-index:3;top:35px;left:50%;transform:translateX(-50%);text-align:center;font-size:10px;line-height:1.35;letter-spacing:1.2px;color:#317b64;background:#f4fff0d9;border:1px solid #fff;border-radius:9px;padding:7px 12px;white-space:nowrap}
+.jar-label b{font-size:12px;color:#236c55}
+.jar-coins{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;align-items:end;gap:3px}
+.jar-coins i{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff0a5,#e8ad39);border:2px solid #c98b2d;color:#925c19;font-style:normal;font-weight:900;font-size:12px;box-shadow:0 2px 2px #81541c44}
+.jar-coins i:nth-child(2){transform:translateY(-10px)}
+.jar-coins i:nth-child(3){transform:translateY(-3px)}
+.jar-sparkle{position:absolute;z-index:5;color:#e5ae42;font-size:23px;animation:sparkle-pop 2.2s ease-in-out infinite}
+.jar-sparkle-one{top:42px;right:20px}.jar-sparkle-two{top:82px;left:13px;animation-delay:.8s}
+.savings-jar .bowl-hint{bottom:5px;color:#317b64;font-size:9px;letter-spacing:1px}
+.savings-jar .falling-coin{top:10px;z-index:7}
+.savings-jar.bowl-bounce .jar-glass{animation:jar-jiggle .42s ease}
+@keyframes jar-jiggle{0%,100%{transform:translateX(-50%) rotate(0)}25%{transform:translateX(-50%) rotate(-4deg)}65%{transform:translateX(-50%) rotate(4deg)}}
+@media(max-width:650px){.piggy-layout{grid-template-columns:1fr}.coin-bowl.savings-jar{margin:auto}}
+
+/* Penny perches on the jar lid; use the native emoji so no square image background appears. */
+.penny-perched{position:absolute;z-index:6;left:50%;top:-20px;transform:translateX(-50%);font-family:system-ui,sans-serif;font-size:62px;line-height:1;filter:drop-shadow(0 5px 3px #173e2b44);transform-origin:50% 90%;animation:penny-perch 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes penny-perch{0%,100%{transform:translateX(-50%) rotate(-3deg) translateY(0)}50%{transform:translateX(-50%) rotate(3deg) translateY(-5px)}}
+.savings-jar .falling-coin{position:absolute;left:var(--coin-x,50%);top:0;z-index:8;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff4a9,#e7a72e);border:2px solid #bf8426;color:#875617;font-size:12px;font-weight:900;font-style:normal;box-shadow:0 3px 5px #52360a55;animation:coin-rain 1.25s cubic-bezier(.2,.65,.35,1) var(--coin-delay,0ms) both;pointer-events:none}
+@keyframes coin-rain{0%{opacity:0;transform:translateY(-20px) rotate(0) scale(.7)}12%{opacity:1}78%{opacity:1}100%{opacity:0;transform:translateY(155px) rotate(var(--coin-spin,360deg)) scale(.9)}}
+.savings-jar.bowl-bounce .penny-perched{animation:penny-cheer .48s ease}
+@keyframes penny-cheer{0%,100%{transform:translateX(-50%) rotate(0) translateY(0)}35%{transform:translateX(-50%) rotate(-9deg) translateY(-12px)}70%{transform:translateX(-50%) rotate(9deg) translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.penny-perched,.savings-jar .falling-coin{animation-duration:.01ms;animation-iteration-count:1}}
+
+/* Use the actual Penny artwork and keep every falling coin clipped inside the glass jar. */
+.penny-perched{display:none!important}
+.penny-mascot{position:absolute;z-index:6;width:94px;height:94px;object-fit:contain;left:50%;top:-57px;transform:translateX(-50%);filter:drop-shadow(0 4px 3px #173e2b44);transform-origin:50% 100%;animation:penny-perch-art 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes penny-perch-art{0%,100%{transform:translateX(-50%) rotate(-3deg) translateY(0)}50%{transform:translateX(-50%) rotate(3deg) translateY(-4px)}}
+.savings-jar .jar-glass{overflow:hidden;isolation:isolate}
+.savings-jar .falling-coin{position:absolute;left:var(--coin-x,50%);top:-28px;z-index:4;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff5b4,#e6a32b);border:2px solid #bd8125;color:#875617;font-size:11px;font-weight:900;font-style:normal;box-shadow:0 2px 5px #52360a55;animation:coin-rain-inside 1.2s cubic-bezier(.2,.65,.35,1) var(--coin-delay,0ms) both;pointer-events:none}
+@keyframes coin-rain-inside{0%{opacity:0;transform:translateY(-8px) rotate(0) scale(.65)}12%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateY(116px) rotate(var(--coin-spin,360deg)) scale(.85)}}
+.savings-jar.bowl-bounce .penny-mascot{animation:penny-cheer-art .48s ease}
+@keyframes penny-cheer-art{0%,100%{transform:translateX(-50%) rotate(0) translateY(0)}35%{transform:translateX(-50%) rotate(-8deg) translateY(-9px)}70%{transform:translateX(-50%) rotate(8deg) translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.penny-mascot,.savings-jar .falling-coin{animation-duration:.01ms;animation-iteration-count:1}}
+
+
+/* Keep Penny and the savings jar fully inside their dashboard card. */
+.piggy-card{min-width:0;overflow:hidden}
+.piggy-layout{min-width:0;width:100%;grid-template-columns:minmax(0,1fr);justify-items:center}
+.piggy-scene{position:relative;width:100%;max-width:300px;min-width:0;min-height:286px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:66px 8px 8px;overflow:hidden}
+.coin-bowl.savings-jar{position:relative;flex:0 0 205px;width:min(220px,100%);max-width:220px;height:205px;min-width:0;margin:0 auto;overflow:visible;box-sizing:border-box}
+.piggy-caption{max-width:100%;text-align:center;overflow-wrap:anywhere}
+.penny-mascot{top:-57px;width:88px;height:88px;max-width:42%;object-fit:contain;background:transparent;opacity:1;z-index:6;filter:drop-shadow(0 4px 3px #173e2b44);}
+/* Preserve the complete Penny artwork: no mask, blur, or edge fade. */
+.penny-mascot{-webkit-mask-image:none;mask-image:none;filter:drop-shadow(0 4px 3px #173e2b44)}
+@media(min-width:760px){.piggy-layout{grid-template-columns:minmax(210px,260px) minmax(0,1fr);justify-items:stretch}.piggy-scene{max-width:300px;min-height:286px}}
+@media(max-width:420px){.piggy-scene{max-width:250px}.coin-bowl.savings-jar{transform:scale(.92);transform-origin:top center;margin-bottom:-16px}}
