@@ -67,3 +67,72 @@ html{min-height:100%;overflow-x:hidden;overflow-y:auto}body{min-height:100vh;hei
   overflow:hidden;
   white-space:nowrap;
 }
+
+
+/* Warm, cheerful MONEYWISE visual refresh */
+:root{
+ --bg:#10251d;
+ --panel:#183329;
+ --card:#1b3a2e;
+ --raised:#254638;
+ --green:#63e6ad;
+ --primary:#f0a35e;
+ --white:#fffaf2;
+ --text:#fff8ee;
+ --muted:#c0cbbd;
+ --line:#365849;
+ --red:#ff8985;
+ --yellow:#f4ca72;
+ --shadow:0 16px 42px rgba(3,18,12,.22);
+}
+body{background:radial-gradient(ellipse at 85% 0%,#254837 0%,var(--bg) 55%);color:var(--text)}
+.sidebar{background:#142e24;border-color:#365849}
+.brand span,.nav-item:hover,.nav-item.active{color:var(--green)}
+.nav-item:hover,.nav-item.active{background:#294c3a}
+.card{border-radius:20px;background:linear-gradient(145deg,#204333 0%,var(--card) 72%);border-color:#3c5c49;box-shadow:0 12px 32px rgba(0,0,0,.14)}
+.btn{border-radius:12px}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#302014}
+.badge{background:#31533e;color:#a1f0c5;border-radius:999px}
+.stat-icon{background:#31533e;color:var(--green);border-radius:13px}
+.progress{background:#294b3b;border-radius:999px;overflow:hidden}
+.progress span{border-radius:999px;background:linear-gradient(90deg,#65dba4,#f2b36e)}
+.achievement{background:#294638;border-color:#42644f;border-radius:14px}
+.weekly-grid>div{background:#294638;border-radius:14px}
+.buddy{width:88px;height:88px;border-radius:26px;background:radial-gradient(circle at 35% 25%,#fff1d6,#f4bd8b 65%,#e99572);font-size:54px;box-shadow:0 7px 0 #a7654d33;position:relative}
+.buddy:after{content:"✦";position:absolute;right:-8px;top:-10px;color:#f4ca72;font-size:22px}
+.piggy-visual{width:148px;height:148px;border:5px solid #f4c58c;background:radial-gradient(circle at 35% 25%,#fff0d7,#f5c18d 70%);box-shadow:0 8px 0 rgba(0,0,0,.12)}
+.piggy-fill{background:linear-gradient(0deg,#f09a65,#f6cb79);opacity:.8}
+.piggy-emoji{font-size:76px;filter:drop-shadow(0 5px 3px #7a483544)}
+/* Consistent columns, predictable card sizing and no horizontal page spill. */
+.main{width:calc(100% - 248px);min-width:0}
+.content{width:100%;max-width:1440px;min-width:0;margin:0 auto;padding:clamp(18px,2.4vw,38px)}
+.grid{width:100%;min-width:0;align-items:stretch}
+.grid>*{min-width:0;max-width:100%}
+.grid.two-col{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{height:100%;min-width:0;overflow-wrap:anywhere}
+.challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(270px,1fr)}
+.challenge-card{min-height:270px}
+.piggy-layout{grid-template-columns:minmax(110px,148px) minmax(0,1fr)}
+.weekly-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.weekly-grid>div{min-width:0}
+.weekly-grid b,.stat-value{overflow-wrap:anywhere}
+@media(max-width:1100px){
+ .grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .weekly-grid{grid-template-columns:1fr}
+ .piggy-layout{grid-template-columns:100px minmax(0,1fr)}
+ .piggy-visual{width:100px;height:100px}
+ .piggy-emoji{font-size:52px}
+}
+@media(max-width:760px){
+ .main{width:100%}
+ .grid.two-col,.challenge-grid{grid-template-columns:1fr}
+ .grid.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .content{padding:18px 14px 32px}
+ .weekly-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:460px){
+ .grid.stats,.weekly-grid{grid-template-columns:1fr}
+ .piggy-layout{grid-template-columns:1fr;text-align:center;justify-items:center}
+}
