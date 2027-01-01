@@ -300,3 +300,16 @@ footer{background:#0b2119cc;border-color:#294638;color:#a7bcaf}
 .savings-jar.bowl-bounce .penny-mascot{animation:penny-cheer-art .48s ease}
 @keyframes penny-cheer-art{0%,100%{transform:translateX(-50%) rotate(0) translateY(0)}35%{transform:translateX(-50%) rotate(-8deg) translateY(-9px)}70%{transform:translateX(-50%) rotate(8deg) translateY(-3px)}}
 @media(prefers-reduced-motion:reduce){.penny-mascot,.savings-jar .falling-coin{animation-duration:.01ms;animation-iteration-count:1}}
+
+
+/* Keep Penny and the savings jar fully inside their dashboard card. */
+.piggy-card{min-width:0;overflow:hidden}
+.piggy-layout{min-width:0;width:100%;grid-template-columns:minmax(0,1fr);justify-items:center}
+.piggy-scene{position:relative;width:100%;max-width:300px;min-width:0;min-height:286px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:66px 8px 8px;overflow:hidden}
+.coin-bowl.savings-jar{position:relative;flex:0 0 205px;width:min(220px,100%);max-width:220px;height:205px;min-width:0;margin:0 auto;overflow:visible;box-sizing:border-box}
+.piggy-caption{max-width:100%;text-align:center;overflow-wrap:anywhere}
+.penny-mascot{top:-57px;width:88px;height:88px;max-width:42%;object-fit:contain;background:transparent;opacity:1;z-index:6;filter:drop-shadow(0 4px 3px #173e2b44);}
+/* Feather the square image corners so the artwork blends into the original dark-green theme. */
+.penny-mascot{-webkit-mask-image:radial-gradient(ellipse 49% 49% at 50% 51%,#000 66%,transparent 100%);mask-image:radial-gradient(ellipse 49% 49% at 50% 51%,#000 66%,transparent 100%)}
+@media(min-width:760px){.piggy-layout{grid-template-columns:minmax(210px,260px) minmax(0,1fr);justify-items:stretch}.piggy-scene{max-width:300px;min-height:286px}}
+@media(max-width:420px){.piggy-scene{max-width:250px}.coin-bowl.savings-jar{transform:scale(.92);transform-origin:top center;margin-bottom:-16px}}
