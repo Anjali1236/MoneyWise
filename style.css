@@ -289,3 +289,14 @@ footer{background:#0b2119cc;border-color:#294638;color:#a7bcaf}
 .savings-jar.bowl-bounce .penny-perched{animation:penny-cheer .48s ease}
 @keyframes penny-cheer{0%,100%{transform:translateX(-50%) rotate(0) translateY(0)}35%{transform:translateX(-50%) rotate(-9deg) translateY(-12px)}70%{transform:translateX(-50%) rotate(9deg) translateY(-5px)}}
 @media(prefers-reduced-motion:reduce){.penny-perched,.savings-jar .falling-coin{animation-duration:.01ms;animation-iteration-count:1}}
+
+/* Use the actual Penny artwork and keep every falling coin clipped inside the glass jar. */
+.penny-perched{display:none!important}
+.penny-mascot{position:absolute;z-index:6;width:94px;height:94px;object-fit:contain;left:50%;top:-57px;transform:translateX(-50%);filter:drop-shadow(0 4px 3px #173e2b44);transform-origin:50% 100%;animation:penny-perch-art 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes penny-perch-art{0%,100%{transform:translateX(-50%) rotate(-3deg) translateY(0)}50%{transform:translateX(-50%) rotate(3deg) translateY(-4px)}}
+.savings-jar .jar-glass{overflow:hidden;isolation:isolate}
+.savings-jar .falling-coin{position:absolute;left:var(--coin-x,50%);top:-28px;z-index:4;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff5b4,#e6a32b);border:2px solid #bd8125;color:#875617;font-size:11px;font-weight:900;font-style:normal;box-shadow:0 2px 5px #52360a55;animation:coin-rain-inside 1.2s cubic-bezier(.2,.65,.35,1) var(--coin-delay,0ms) both;pointer-events:none}
+@keyframes coin-rain-inside{0%{opacity:0;transform:translateY(-8px) rotate(0) scale(.65)}12%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateY(116px) rotate(var(--coin-spin,360deg)) scale(.85)}}
+.savings-jar.bowl-bounce .penny-mascot{animation:penny-cheer-art .48s ease}
+@keyframes penny-cheer-art{0%,100%{transform:translateX(-50%) rotate(0) translateY(0)}35%{transform:translateX(-50%) rotate(-8deg) translateY(-9px)}70%{transform:translateX(-50%) rotate(8deg) translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.penny-mascot,.savings-jar .falling-coin{animation-duration:.01ms;animation-iteration-count:1}}
