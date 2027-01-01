@@ -26,7 +26,7 @@ const required = [
   ['Virtual piggy bank', 'function piggyBank'],
   ['Achievement badges', 'function achievementPanel'],
   ['Weekly report', 'function weeklyReport'],
-  ['MoneyWise Buddy', 'MoneyWise Buddy'],
+  ['MoneyWise Assistant', 'MoneyWise Assistant'],
   ['Learning zone', 'function learn'],
   ['Wishlist planner', 'function wishlist']
 ];
@@ -51,4 +51,4 @@ for (const [label, ok] of [
   if (!ok) failed++;
 }
 if (failed) process.exitCode = 1;
-else console.log('\nAll CASHFLOW smoke checks passed.');
+else console.log('\nAll MONEYWISE smoke checks passed.');
