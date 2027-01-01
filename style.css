@@ -260,3 +260,23 @@ footer{background:#0b2119cc;border-color:#294638;color:#a7bcaf}
 .bowl-shape:before{z-index:1}
 .bowl-coins{z-index:6}
 .bowl-hint{z-index:7}
+
+/* Penny's savings garden: a self-contained CSS jar, no external mascot image. */
+.coin-bowl.savings-jar{width:220px;height:205px;display:flex;align-items:center;justify-content:center;background:none;border:0;border-radius:0;overflow:visible;position:relative;cursor:pointer;isolation:isolate}
+.jar-glass{position:absolute;left:50%;top:38px;transform:translateX(-50%);width:145px;height:132px;border:5px solid #a8e4cb;border-top:0;border-radius:18px 18px 34px 34px;background:linear-gradient(110deg,#d8fff0aa 0 12%,#ffffff20 13% 23%,#9bdcc533 24% 100%);box-shadow:inset 8px 0 12px #fff5,inset -8px 0 12px #4b9d7a22,0 12px 18px #123d3022;overflow:hidden;z-index:2}
+.jar-glass:before{content:"";position:absolute;left:13px;top:13px;width:10px;height:78px;border-radius:9px;background:#fff8;transform:rotate(7deg)}
+.jar-lid{position:absolute;z-index:4;left:50%;top:27px;transform:translateX(-50%);width:158px;height:20px;border-radius:9px;background:linear-gradient(#f7d78c,#dba84e);border:3px solid #fff0c9;box-shadow:0 4px 0 #b77e3b55}
+.jar-base{position:absolute;z-index:1;left:50%;bottom:30px;transform:translateX(-50%);width:155px;height:15px;border-radius:50%;background:#74b99b55;filter:blur(4px)}
+.jar-label{position:absolute;z-index:3;top:35px;left:50%;transform:translateX(-50%);text-align:center;font-size:10px;line-height:1.35;letter-spacing:1.2px;color:#317b64;background:#f4fff0d9;border:1px solid #fff;border-radius:9px;padding:7px 12px;white-space:nowrap}
+.jar-label b{font-size:12px;color:#236c55}
+.jar-coins{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;align-items:end;gap:3px}
+.jar-coins i{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff0a5,#e8ad39);border:2px solid #c98b2d;color:#925c19;font-style:normal;font-weight:900;font-size:12px;box-shadow:0 2px 2px #81541c44}
+.jar-coins i:nth-child(2){transform:translateY(-10px)}
+.jar-coins i:nth-child(3){transform:translateY(-3px)}
+.jar-sparkle{position:absolute;z-index:5;color:#e5ae42;font-size:23px;animation:sparkle-pop 2.2s ease-in-out infinite}
+.jar-sparkle-one{top:42px;right:20px}.jar-sparkle-two{top:82px;left:13px;animation-delay:.8s}
+.savings-jar .bowl-hint{bottom:5px;color:#317b64;font-size:9px;letter-spacing:1px}
+.savings-jar .falling-coin{top:10px;z-index:7}
+.savings-jar.bowl-bounce .jar-glass{animation:jar-jiggle .42s ease}
+@keyframes jar-jiggle{0%,100%{transform:translateX(-50%) rotate(0)}25%{transform:translateX(-50%) rotate(-4deg)}65%{transform:translateX(-50%) rotate(4deg)}}
+@media(max-width:650px){.piggy-layout{grid-template-columns:1fr}.coin-bowl.savings-jar{margin:auto}}
